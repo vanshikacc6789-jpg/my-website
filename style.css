@@ -135,18 +135,19 @@ h4{
 .col-4:hover{
     transform: translateY(-5px);
 }
-/*------- offer ------*/
+/*---------- offer ---------*/
 
 .offer{
     background: radial-gradient(#fff,#ffd6d6);
     margin-top: 80px;
     padding: 30px 0;
+    width: 100%;
 }
 .col-2 .offer-img{
     padding: 50px;
 }
 small{
-    color: #555;
+    color:#555;
 }
 /*---------- testimonial --------*/
 .testimonial{
@@ -265,7 +266,7 @@ ul{
         background: #333;
         width: 100%;
         overflow: hidden;
-        transition: max-height 0.5;
+        transition: max-height 0.5s;
     }
     nav ul li{
         display: block;
@@ -276,10 +277,10 @@ ul{
     nav ul li a{
         color: #fff;
 }
-    .menu-icon{
-        display: block;
-        cursor: pointer;
-    }
+.menu-icon{
+    display: block;
+    cursor: pointer;
+   }
 }
 /*--- media query for less than 600 screen size---*/
 @media only screen and (max-width: 600px){

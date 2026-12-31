@@ -26,8 +26,9 @@
             </ul>
         </nav>
         <img src="cart.png" width="30px" height="30px">
-        <img src="menu.png" class="menu-icon" 
+        <img src="menu.png" class="menu-icon"
         onclick="menutoggle()">
+    </div>
     </div>
 <div class="row">
 <div class="col-2">
@@ -210,7 +211,8 @@
 </div>
 </div>
 </div>
-<!------  offer   ------>
+</div>
+<!-----------  offer   ----------->
 <div class="offer">
     <div class="small-container">
         <div class="row">
@@ -221,14 +223,14 @@
                 <p>Exclusively Available on Redstore</p>
 <h1>Smart Band 4</h1>
 <small>The Mi Smart Band 4 features a 39.9% larger(than Mi Band 3) AMOLED color full-touch display with adjustable brightness,so everything is clear as can be.</small>
-<a href="" class="btn">Buy Now &#8594</a>
+<a href="" class="btn">Buy Now &#8594;</a>
             </div>
         </div>
     </div>
 </div>
 <!-------- testimonial   --------->
 <div class="testimonial">
-    <div class="small container">
+    <div class="small-container">
         <div class="row">
             <div class="col-3">
         <i class="fa fa-quote-left"></i>
@@ -238,13 +240,12 @@
             <i class="fa fa-star"></i>
             <i class="fa fa-star"></i>
             <i class="fa fa-star"></i>
-            <i class="fa fa-star-o" aria-hidden="true"></i>
+            <i class="fa fa-star-o"></i>
     </div>
     <img src="user-1.png">
     <h3>Sean Parker</h3>
      </div>
-     <div class="row">
-            <div class="col-3">
+     <div class="col-3">
         <i class="fa fa-quote-left"></i>
                 <p>Lorem Ipsum is simply dummmy text of the printing and typesetting industry.Loreum Ipsum has been the industry's standard dummy text ever</p>
                 <div class="rating">
@@ -252,13 +253,12 @@
             <i class="fa fa-star"></i>
             <i class="fa fa-star"></i>
             <i class="fa fa-star"></i>
-            <i class="fa fa-star-o" aria-hidden="true"></i>
+            <i class="fa fa-star-o"></i>
     </div>
     <img src="user-2.png">
     <h3>Mike Smith</h3>
      </div>
-     <div class="row">
-            <div class="col-3">
+        <div class="col-3">
         <i class="fa fa-quote-left"></i>
                 <p>Lorem Ipsum is simply dummmy text of the printing and typesetting industry.Loreum Ipsum has been the industry's standard dummy text ever</p>
                 <div class="rating">
@@ -272,7 +272,7 @@
     <h3>Mable joe</h3>
      </div>
     </div>
-</div>
+    </div>
 <!----------- brands ------------>
 <div class="brands">
     <div class="small-container">
@@ -342,11 +342,11 @@
     function menutoggle(){
         if(MenuItems.style.maxHeight == "0px")
         {
-MenuItems.style.maxHeight == "200px"
+MenuItems.style.maxHeight = "200px"
         }
         else
         {
-            MenuItems.style.maxHeight == "0px"
+            MenuItems.style.maxHeight = "0px"
         }
     }
 </script>
